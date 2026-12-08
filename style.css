@@ -1,0 +1,141 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Calculator Container */
+.calculator {
+    width: 340px;
+    background: #151827;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.header h2 {
+    font-size: 21px;
+}
+
+.header span {
+    font-size: 11px;
+    color: #a5b4fc;
+}
+
+/* Display */
+.display {
+    background: #202438;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: right;
+    margin-bottom: 20px;
+    min-height: 105px;
+    overflow: hidden;
+}
+
+#previous {
+    color: #9ca3af;
+    font-size: 15px;
+    min-height: 22px;
+}
+
+#current {
+    color: white;
+    font-size: 35px;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Calculator Buttons */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 14px;
+    background: #292e43;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #414966;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Special Buttons */
+.special {
+    background: #414966;
+    color: #c7d2fe;
+}
+
+/* Operator Buttons */
+.operator {
+    background: #5145cd;
+}
+
+.operator:hover {
+    background: #695de5;
+}
+
+/* Equal Button */
+.equal {
+    background: #8b5cf6;
+    font-weight: bold;
+}
+
+.equal:hover {
+    background: #a78bfa;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 11px;
+    margin-top: 22px;
+}
+
+/* Responsive Design */
+@media (max-width: 380px) {
+    .calculator {
+        width: 100%;
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+    }
+}
